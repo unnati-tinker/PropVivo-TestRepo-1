@@ -1,7 +1,7 @@
 # **PropVIVO**
 # **About the Company**
 
-# **PropVIVO is a technology** driven community association management company focused on simplifying and modernizing the management of residential communities, homeowners associations, and condominium associations.
+ **PropVIVO is a technology** driven community association management company focused on simplifying and modernizing the management of residential communities, homeowners associations, and condominium associations.
 
 Founded in 2013 and headquartered in Bellevue, Washington, PropVIVO combines professional management services with technology to improve operational efficiency, financial transparency, and communication within residential communities.
 
