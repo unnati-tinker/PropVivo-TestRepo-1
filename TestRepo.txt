@@ -1,1 +1,35 @@
-hiiiiiiiiiiiii
+# **PROPVIVO PROJECT DEVELOPMENT REPOSITORY**
+
+# **Project Overview**
+
+This repository is maintained as part of my internship experience at PropVIVO. It serves as a workspace for development activities, technical learning, and practical implementation of software development concepts.
+
+# **Purpose**
+
+The purpose of this repository is to maintain project related files, organize development work, track changes, and gain practical experience with professional software development workflows.
+
+# **Development Activities**
+
+Understanding project requirements and development workflows.
+Writing and maintaining organized source code.
+Practicing version control using Git and GitHub.
+Managing project files and documentation.
+Improving coding practices and problem solving skills.
+
+# **Tools and Technologies**
+
+**Git GitHub Visual Studio Code**
+
+# **Internship Learning Objectives**
+
+To gain practical exposure to software development, understand collaborative development practices, improve technical proficiency, and apply programming knowledge to real world projects.
+
+# **Repository Maintenance**
+
+Project files and documentation are maintained systematically. Changes are tracked through Git commits to support version control and development history.
+
+Company
+
+PropVIVO
+
+**Official Website: https://www.propvivo.com/**
